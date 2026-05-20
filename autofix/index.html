@@ -1,0 +1,207 @@
+<!-- Splash / Landing Page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+    <title>AutoFix</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="css/style.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <!-- APP CONTAINER -->
+
+    <div class="app-container splash-screen">
+
+        <!-- DARK OVERLAY -->
+
+        <div class="overlay"></div>
+
+        <!-- SPLASH CONTENT -->
+
+        <div class="splash-content slide-up">
+
+            <!-- LOGO -->
+
+            <img src="assets/images/logo.png"
+                alt="AutoFix Logo"
+                class="logo" />
+
+            <!-- TITLE -->
+
+            <h1>
+
+                Emergency
+                Roadside
+                Assistance
+
+            </h1>
+
+            <!-- TAGLINE -->
+
+            <p class="tagline">
+
+                Fast, trusted mechanics
+                near your location —
+                anytime, anywhere.
+
+            </p>
+
+            <!-- LOGIN FORM -->
+
+            <div class="card mt-30">
+
+                <h3 class="mb-20">
+
+                    Login to Continue
+
+                </h3>
+
+                <!-- EMAIL -->
+
+                <input type="email"
+                    id="loginEmail"
+                    class="input-box mb-20"
+                    placeholder="Enter your email" />
+
+                <!-- PASSWORD -->
+
+                <input type="password"
+                    id="loginPassword"
+                    class="input-box mb-20"
+                    placeholder="Enter your password" />
+
+                <!-- LOGIN BUTTON -->
+
+                <button class="btn btn-yellow"
+                    onclick="login()">
+
+                    Login
+
+                </button>
+
+                <!-- SIGNUP BUTTON -->
+
+                <button class="btn btn-dark mt-20"
+                    onclick="toggleSignup()">
+
+                    Create Account
+
+                </button>
+
+                <!-- FORGOT PASSWORD -->
+
+                <p class="mt-20"
+                    style="text-align:center;
+                    cursor:pointer;"
+                    onclick="forgotPassword()">
+
+                    Forgot Password?
+
+                </p>
+
+            </div>
+
+            <!-- SIGNUP FORM -->
+
+            <div class="card mt-20"
+                id="signupBox"
+                style="display:none;">
+
+                <h3 class="mb-20">
+
+                    Create Account
+
+                </h3>
+
+                <!-- NAME -->
+
+                <input type="text"
+                    id="signupName"
+                    class="input-box mb-20"
+                    placeholder="Full Name" />
+
+                <!-- EMAIL -->
+
+                <input type="email"
+                    id="signupEmail"
+                    class="input-box mb-20"
+                    placeholder="Email Address" />
+
+                <!-- PHONE -->
+
+                <input type="tel"
+                    id="signupPhone"
+                    class="input-box mb-20"
+                    placeholder="Phone Number" />
+
+                <!-- PASSWORD -->
+
+                <input type="password"
+                    id="signupPassword"
+                    class="input-box mb-20"
+                    placeholder="Create Password" />
+
+                <!-- SIGNUP BUTTON -->
+
+                <button class="btn btn-yellow"
+                    onclick="signup()">
+
+                    Sign Up
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+
+    <!-- INLINE SCRIPT -->
+
+    <script>
+
+        function toggleSignup() {
+
+            const signupBox =
+                document.getElementById("signupBox");
+
+            if (
+                signupBox.style.display === "none"
+            ) {
+
+                signupBox.style.display = "block";
+
+            } else {
+
+                signupBox.style.display = "none";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

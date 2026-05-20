@@ -1,0 +1,377 @@
+<!-- Service In Progress Page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+    <title>Service In Progress - AutoFix</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="css/style.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <div class="app-container fade-in">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div class="icon-btn"
+                onclick="window.location.href='tracking.html'">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+            </div>
+
+            <h3>Service In Progress</h3>
+
+            <div class="icon-btn">
+
+                <i class="fa-solid fa-gear"></i>
+
+            </div>
+
+        </div>
+
+        <!-- STATUS CARD -->
+
+        <div class="section">
+
+            <div class="card slide-up">
+
+                <div class="flex-center flex-column">
+
+                    <div class="live-route"
+                        style="
+                        width:120px;
+                        height:120px;
+                        border-radius:50%;
+                        background:#ffcc00;
+                        display:flex;
+                        align-items:center;
+                        justify-content:center;
+                        margin-bottom:20px;
+                    ">
+
+                        <i class="fa-solid fa-screwdriver-wrench"
+                            style="
+                            font-size:45px;
+                            color:#000;
+                        "></i>
+
+                    </div>
+
+                    <h2>
+
+                        Repair Ongoing
+
+                    </h2>
+
+                    <p class="mt-10"
+                        style="text-align:center;">
+
+                        Your mechanic is currently
+                        fixing the vehicle.
+
+                    </p>
+
+                    <span class="status-pill mt-20">
+
+                        In Progress
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SERVICE DETAILS -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    Service Details
+
+                </h3>
+
+                <div class="detail-row">
+
+                    <span>Service Type</span>
+
+                    <strong id="bookingService">
+
+                        Battery Repair
+
+                    </strong>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <span>Mechanic</span>
+
+                    <strong id="bookingMechanic">
+
+                        Rahul Sharma
+
+                    </strong>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <span>Estimated Cost</span>
+
+                    <strong id="bookingPrice">
+
+                        ₹899
+
+                    </strong>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <span>Status</span>
+
+                    <strong>
+
+                        Working...
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PROGRESS CHECKLIST -->
+
+        <div class="section">
+
+            <h3 class="mb-20">
+
+                Repair Progress
+
+            </h3>
+
+            <!-- STEP 1 -->
+
+            <div class="card mb-20">
+
+                <div class="flex-between">
+
+                    <div>
+
+                        <h4>
+
+                            Vehicle Inspection
+
+                        </h4>
+
+                        <p>
+
+                            Initial diagnostics completed
+
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-circle-check"
+                        style="
+                        color:#22c55e;
+                        font-size:24px;
+                    "></i>
+
+                </div>
+
+            </div>
+
+            <!-- STEP 2 -->
+
+            <div class="card mb-20">
+
+                <div class="flex-between">
+
+                    <div>
+
+                        <h4>
+
+                            Problem Detection
+
+                        </h4>
+
+                        <p>
+
+                            Battery issue identified
+
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-circle-check"
+                        style="
+                        color:#22c55e;
+                        font-size:24px;
+                    "></i>
+
+                </div>
+
+            </div>
+
+            <!-- STEP 3 -->
+
+            <div class="card">
+
+                <div class="flex-between">
+
+                    <div>
+
+                        <h4>
+
+                            Repair In Progress
+
+                        </h4>
+
+                        <p>
+
+                            Replacing damaged battery
+
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-spinner fa-spin"
+                        style="
+                        color:#ffcc00;
+                        font-size:24px;
+                    "></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MECHANIC CARD -->
+
+        <div class="section">
+
+            <h3 class="mb-20">
+
+                Assigned Mechanic
+
+            </h3>
+
+            <div class="mechanic-card">
+
+                <div class="mechanic-info">
+
+                    <img src="assets/images/mechanic.png"
+                        alt="Mechanic" />
+
+                    <div>
+
+                        <h4>
+
+                            Rahul Sharma
+
+                        </h4>
+
+                        <p>
+
+                            Auto Technician
+
+                        </p>
+
+                        <span class="rating">
+
+                            ★ 4.9
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <div class="icon-btn">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NOTES -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    Notes
+
+                </h3>
+
+                <p>
+
+                    The mechanic may take around
+                    15-20 minutes to complete the repair.
+                    Please stay nearby for confirmation.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ACTION BUTTON -->
+
+        <div class="section">
+
+            <button class="btn btn-yellow"
+                onclick="completeService()">
+
+                Complete Service
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/booking.js"></script>
+
+</body>
+
+</html>

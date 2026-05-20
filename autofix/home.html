@@ -1,0 +1,379 @@
+<!-- Home Page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+    <title>Home - AutoFix</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="css/style.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <div class="app-container fade-in">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div>
+
+                <p>Hello 👋</p>
+
+                <h2 id="userName">
+
+                    Yuvi
+
+                </h2>
+
+            </div>
+
+            <div class="icon-btn"
+                onclick="logout()">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+            </div>
+
+        </div>
+
+        <!-- BANNER -->
+
+        <div class="section">
+
+            <div class="banner slide-up">
+
+                <h3>
+                    Need Emergency
+                    Roadside Assistance?
+                </h3>
+
+                <p>
+                    Fast mechanics near your location
+                    anytime, anywhere.
+                </p>
+
+                <button
+                    onclick="window.location.href='location.html'">
+
+                    Book Now
+
+                </button>
+
+                <img src="assets/images/towtruck.png"
+                    alt="Tow Truck" />
+
+            </div>
+
+        </div>
+
+        <!-- SEARCH -->
+
+        <div class="section">
+
+            <input type="text"
+                class="input-box"
+                placeholder="Search services..." />
+
+        </div>
+
+        <!-- SERVICES -->
+
+        <div class="section">
+
+            <div class="flex-between mb-20">
+
+                <h3>Popular Services</h3>
+
+                <p>View All</p>
+
+            </div>
+
+            <div class="grid-2">
+
+                <!-- SERVICE 1 -->
+
+                <div class="service-card"
+                    data-service="Battery Repair"
+                    onclick="selectService('Battery Repair', 899)">
+
+                    <i class="fa-solid fa-car-battery fa-2x"></i>
+
+                    <h4 class="mt-10">
+
+                        Battery Repair
+
+                    </h4>
+
+                </div>
+
+                <!-- SERVICE 2 -->
+
+                <div class="service-card"
+                    data-service="Flat Tire"
+                    onclick="selectService('Flat Tire', 599)">
+
+                    <i class="fa-solid fa-gear fa-2x"></i>
+
+                    <h4 class="mt-10">
+
+                        Flat Tire
+
+                    </h4>
+
+                </div>
+
+                <!-- SERVICE 3 -->
+
+                <div class="service-card"
+                    data-service="Fuel Delivery"
+                    onclick="selectService('Fuel Delivery', 799)">
+
+                    <i class="fa-solid fa-gas-pump fa-2x"></i>
+
+                    <h4 class="mt-10">
+
+                        Fuel Delivery
+
+                    </h4>
+
+                </div>
+
+                <!-- SERVICE 4 -->
+
+                <div class="service-card"
+                    data-service="Engine Repair"
+                    onclick="selectService('Engine Repair', 1499)">
+
+                    <i class="fa-solid fa-screwdriver-wrench fa-2x"></i>
+
+                    <h4 class="mt-10">
+
+                        Engine Repair
+
+                    </h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- QUICK STATS -->
+
+        <div class="section">
+
+            <div class="stats-grid">
+
+                <div class="stats-box">
+
+                    <h2>24/7</h2>
+
+                    <p>Support</p>
+
+                </div>
+
+                <div class="stats-box">
+
+                    <h2>4.9★</h2>
+
+                    <p>Ratings</p>
+
+                </div>
+
+                <div class="stats-box">
+
+                    <h2>500+</h2>
+
+                    <p>Mechanics</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NEARBY MECHANICS -->
+
+        <div class="section">
+
+            <div class="flex-between mb-20">
+
+                <h3>Nearby Mechanics</h3>
+
+                <p>See All</p>
+
+            </div>
+
+            <!-- CARD 1 -->
+
+            <div class="mechanic-card"
+                onclick="chooseMechanic('Rahul Sharma', 899, 10, 2.5)">
+
+                <div class="mechanic-info">
+
+                    <img src="assets/images/mechanic.png"
+                        alt="Mechanic" />
+
+                    <div>
+
+                        <h4>
+
+                            Rahul Sharma
+
+                        </h4>
+
+                        <p>Auto Technician</p>
+
+                        <span class="rating">
+
+                            ★ 4.9
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <h4>₹899</h4>
+
+                    <p>10 mins</p>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="mechanic-card"
+                onclick="chooseMechanic('Amit Verma', 699, 8, 1.8)">
+
+                <div class="mechanic-info">
+
+                    <img src="assets/images/mechanic.png"
+                        alt="Mechanic" />
+
+                    <div>
+
+                        <h4>
+
+                            Amit Verma
+
+                        </h4>
+
+                        <p>Battery Expert</p>
+
+                        <span class="rating">
+
+                            ★ 4.8
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <h4>₹699</h4>
+
+                    <p>8 mins</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- HOW IT WORKS -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    How It Works
+
+                </h3>
+
+                <p>
+
+                    1. Select your service <br />
+                    2. Choose a nearby mechanic <br />
+                    3. Track live arrival <br />
+                    4. Get your vehicle fixed
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM NAV -->
+
+        <div class="bottom-nav">
+
+            <div class="nav-item active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Home</span>
+
+            </div>
+
+            <div class="nav-item"
+                onclick="window.location.href='location.html'">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <span>Map</span>
+
+            </div>
+
+            <div class="nav-item"
+                onclick="window.location.href='booking.html'">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>Booking</span>
+
+            </div>
+
+            <div class="nav-item"
+                onclick="window.location.href='review.html'">
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>Review</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/booking.js"></script>
+
+</body>
+
+</html>

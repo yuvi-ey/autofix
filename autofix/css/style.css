@@ -1,0 +1,607 @@
+/* =========================
+   AUTOFIX GLOBAL STYLES
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+    --yellow:#ffcc00;
+    --black:#0f0f0f;
+    --dark:#181818;
+    --dark2:#222222;
+    --gray:#2f2f2f;
+    --light-gray:#a0a0a0;
+    --white:#ffffff;
+    --green:#22c55e;
+    --red:#ef4444;
+
+    --shadow:0 10px 30px rgba(0,0,0,0.25);
+    --radius:22px;
+    --transition:0.3s ease;
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--black);
+    color:var(--white);
+    overflow-x:hidden;
+}
+
+/* =========================
+   MOBILE APP CONTAINER
+========================= */
+
+.app-container{
+    width:100%;
+    max-width:430px;
+    min-height:100vh;
+    margin:auto;
+    background:var(--dark);
+    position:relative;
+    overflow:hidden;
+}
+
+/* =========================
+   COMMON SPACING
+========================= */
+
+.section{
+    padding:20px;
+}
+
+.mt-10{
+    margin-top:10px;
+}
+
+.mt-20{
+    margin-top:20px;
+}
+
+.mt-30{
+    margin-top:30px;
+}
+
+.mb-20{
+    margin-bottom:20px;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1{
+    font-size:32px;
+    font-weight:700;
+}
+
+h2{
+    font-size:24px;
+    font-weight:600;
+}
+
+h3{
+    font-size:18px;
+    font-weight:600;
+}
+
+p{
+    font-size:14px;
+    line-height:1.6;
+    color:var(--light-gray);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:16px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+.btn-yellow{
+    background:var(--yellow);
+    color:var(--black);
+}
+
+.btn-yellow:hover{
+    transform:translateY(-2px);
+    opacity:0.95;
+}
+
+.btn-dark{
+    background:transparent;
+    border:2px solid var(--white);
+    color:var(--white);
+}
+
+.btn-dark:hover{
+    background:var(--white);
+    color:var(--black);
+}
+
+.btn-red{
+    background:transparent;
+    border:2px solid var(--red);
+    color:var(--red);
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.input-box{
+    width:100%;
+    height:52px;
+    background:var(--dark2);
+    border:none;
+    border-radius:14px;
+    padding:0 18px;
+    color:var(--white);
+    font-size:14px;
+    outline:none;
+}
+
+.input-box::placeholder{
+    color:#888;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+    background:var(--dark2);
+    border-radius:20px;
+    padding:16px;
+    box-shadow:var(--shadow);
+}
+
+.service-card{
+    background:var(--dark2);
+    border-radius:18px;
+    padding:18px;
+    text-align:center;
+    transition:var(--transition);
+    cursor:pointer;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+}
+
+.service-card img{
+    width:32px;
+    margin-bottom:10px;
+}
+
+.service-card h4{
+    font-size:13px;
+    font-weight:500;
+}
+
+/* =========================
+   FLEX UTILITIES
+========================= */
+
+.flex{
+    display:flex;
+}
+
+.flex-between{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.flex-center{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+/* =========================
+   SPLASH SCREEN
+========================= */
+
+.splash-screen{
+    height:100vh;
+    background:url('../assets/images/mechanic-bg.jpg') center/cover;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+
+.splash-content{
+    position:absolute;
+    bottom:40px;
+    left:20px;
+    right:20px;
+    z-index:2;
+}
+
+.logo{
+    width:90px;
+    margin-bottom:20px;
+}
+
+.tagline{
+    color:#ddd;
+    margin:15px 0 30px;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.top-bar{
+    padding:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.icon-btn{
+    width:42px;
+    height:42px;
+    border-radius:12px;
+    background:var(--dark2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+.icon-btn:hover{
+    background:var(--yellow);
+    color:var(--black);
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.banner{
+    background:var(--yellow);
+    color:var(--black);
+    border-radius:22px;
+    padding:20px;
+    position:relative;
+    overflow:hidden;
+}
+
+.banner img{
+    position:absolute;
+    right:10px;
+    bottom:0;
+    width:120px;
+}
+
+.banner h3{
+    margin-bottom:8px;
+}
+
+.banner button{
+    margin-top:15px;
+    width:auto;
+    padding:12px 18px;
+    border:none;
+    border-radius:12px;
+    background:var(--black);
+    color:var(--white);
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* =========================
+   MECHANIC CARD
+========================= */
+
+.mechanic-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:var(--dark2);
+    border-radius:18px;
+    padding:15px;
+    margin-bottom:15px;
+    transition:var(--transition);
+    cursor:pointer;
+}
+
+.mechanic-card:hover{
+    transform:scale(1.02);
+}
+
+.mechanic-info{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.mechanic-info img{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.mechanic-info h4{
+    font-size:15px;
+}
+
+.rating{
+    color:var(--yellow);
+    font-size:13px;
+}
+
+/* =========================
+   MAP
+========================= */
+
+#map,
+#trackingMap{
+    width:100%;
+    height:350px;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+/* =========================
+   STATS BOX
+========================= */
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.stats-box{
+    background:var(--dark2);
+    border-radius:18px;
+    padding:15px;
+    text-align:center;
+}
+
+.stats-box h2{
+    font-size:20px;
+}
+
+/* =========================
+   BOOKING DETAILS
+========================= */
+
+.detail-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 0;
+    border-bottom:1px solid rgba(255,255,255,0.06);
+}
+
+.detail-row:last-child{
+    border-bottom:none;
+}
+
+/* =========================
+   TRACKING
+========================= */
+
+.status-pill{
+    background:rgba(34,197,94,0.15);
+    color:var(--green);
+    padding:6px 14px;
+    border-radius:50px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.live-route{
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.05);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* =========================
+   REVIEW STARS
+========================= */
+
+.stars{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:20px 0;
+}
+
+.stars i{
+    font-size:34px;
+    color:var(--yellow);
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+.stars i:hover{
+    transform:scale(1.2);
+}
+
+/* =========================
+   IMAGE PREVIEW
+========================= */
+
+.upload-box{
+    width:100px;
+    height:100px;
+    border-radius:18px;
+    background:var(--dark2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.upload-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* =========================
+   BOTTOM NAVIGATION
+========================= */
+
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:100%;
+    max-width:430px;
+    background:var(--dark2);
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    border-top:1px solid rgba(255,255,255,0.08);
+    z-index:1000;
+}
+
+.nav-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:5px;
+    color:#aaa;
+    font-size:12px;
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+.nav-item.active,
+.nav-item:hover{
+    color:var(--yellow);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.fade-in{
+    animation:fadeIn 0.5s ease;
+}
+
+.slide-up{
+    animation:slideUp 0.5s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes slideUp{
+    from{
+        transform:translateY(40px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--yellow);
+    border-radius:20px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    .banner img{
+        width:100px;
+    }
+
+    .service-card{
+        padding:15px;
+    }
+}

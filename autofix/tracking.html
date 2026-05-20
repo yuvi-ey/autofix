@@ -1,0 +1,316 @@
+<!-- Tracking Page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+    <title>Track Mechanic - AutoFix</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="css/style.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- LEAFLET CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+</head>
+
+<body>
+
+    <div class="app-container fade-in">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div class="icon-btn"
+                onclick="window.location.href='booking.html'">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+            </div>
+
+            <h3>Live Tracking</h3>
+
+            <div class="icon-btn"
+                onclick="shareLocation()">
+
+                <i class="fa-solid fa-share-nodes"></i>
+
+            </div>
+
+        </div>
+
+        <!-- TRACKING MAP -->
+
+        <div class="section">
+
+            <div id="trackingMap"></div>
+
+        </div>
+
+        <!-- LIVE STATUS -->
+
+        <div class="section">
+
+            <div class="card slide-up">
+
+                <div class="flex-between">
+
+                    <div>
+
+                        <p>Mechanic Arriving In</p>
+
+                        <h2 id="liveETA">
+
+                            10 mins
+
+                        </h2>
+
+                    </div>
+
+                    <span class="status-pill">
+
+                        Live
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BOOKING DETAILS -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    Booking Information
+
+                </h3>
+
+                <div class="detail-row">
+
+                    <span>Mechanic</span>
+
+                    <strong id="trackingMechanic">
+
+                        Rahul Sharma
+
+                    </strong>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <span>Service</span>
+
+                    <strong id="trackingService">
+
+                        Battery Repair
+
+                    </strong>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <span>Amount</span>
+
+                    <strong id="trackingPrice">
+
+                        ₹899
+
+                    </strong>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <span>Status</span>
+
+                    <strong id="bookingStatus">
+
+                        On The Way
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MECHANIC CARD -->
+
+        <div class="section">
+
+            <h3 class="mb-20">
+
+                Assigned Mechanic
+
+            </h3>
+
+            <div class="mechanic-card">
+
+                <div class="mechanic-info">
+
+                    <img src="assets/images/mechanic.png"
+                        alt="Mechanic" />
+
+                    <div>
+
+                        <h4>
+
+                            Rahul Sharma
+
+                        </h4>
+
+                        <p>
+
+                            Auto Technician
+
+                        </p>
+
+                        <span class="rating">
+
+                            ★ 4.9 (320 Reviews)
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div style="
+                    display:flex;
+                    gap:10px;
+                ">
+
+                    <div class="icon-btn"
+                        onclick="callMechanic()">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </div>
+
+                    <div class="icon-btn"
+                        onclick="chatMechanic()">
+
+                        <i class="fa-solid fa-comment"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LIVE UPDATES -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    Live Updates
+
+                </h3>
+
+                <p>
+
+                    🚗 Mechanic has accepted your request.
+
+                </p>
+
+                <p class="mt-10">
+
+                    📍 Mechanic is heading towards your location.
+
+                </p>
+
+                <p class="mt-10">
+
+                    🔧 Please keep your vehicle accessible.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- SAFETY SECTION -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    Safety Tips
+
+                </h3>
+
+                <p>
+
+                    • Stay in a safe location while waiting. <br />
+                    • Verify mechanic details before service. <br />
+                    • Share your trip with friends/family.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="section">
+
+            <button class="btn btn-yellow"
+                onclick="window.location.href='progress.html'">
+
+                View Service Progress
+
+            </button>
+
+            <button class="btn btn-red mt-20"
+                onclick="cancelTracking()">
+
+                Cancel Service
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- LEAFLET JS -->
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- JS -->
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/tracking.js"></script>
+
+</body>
+
+</html>

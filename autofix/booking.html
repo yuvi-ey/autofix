@@ -1,0 +1,312 @@
+<!-- Booking Details Page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Booking Details - AutoFix</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <div class="app-container fade-in">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div class="icon-btn"
+                onclick="window.location.href='mechanic.html'">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+            </div>
+
+            <h3>Booking Details</h3>
+
+            <div class="icon-btn">
+
+                <i class="fa-solid fa-ellipsis"></i>
+
+            </div>
+
+        </div>
+
+        <!-- BOOKING CARD -->
+
+        <div class="section">
+
+            <div class="card slide-up">
+
+                <div class="flex-between">
+
+                    <div>
+
+                        <p>Booking ID</p>
+                        <h3 id="bookingId">BK001</h3>
+
+                    </div>
+
+                    <span class="status-pill"
+                        id="bookingStatus">
+
+                        Confirmed
+
+                    </span>
+
+                </div>
+
+                <div class="mt-20">
+
+                    <div class="detail-row">
+
+                        <span>Service</span>
+
+                        <strong id="bookingService">
+
+                            Battery Repair
+
+                        </strong>
+
+                    </div>
+
+                    <div class="detail-row">
+
+                        <span>Mechanic</span>
+
+                        <strong id="bookingMechanic">
+
+                            Rahul Sharma
+
+                        </strong>
+
+                    </div>
+
+                    <div class="detail-row">
+
+                        <span>ETA</span>
+
+                        <strong id="bookingETA">
+
+                            10 mins
+
+                        </strong>
+
+                    </div>
+
+                    <div class="detail-row">
+
+                        <span>Distance</span>
+
+                        <strong id="bookingDistance">
+
+                            2.5 km
+
+                        </strong>
+
+                    </div>
+
+                    <div class="detail-row">
+
+                        <span>Location</span>
+
+                        <strong id="bookingLocation">
+
+                            Mumbai
+
+                        </strong>
+
+                    </div>
+
+                    <div class="detail-row">
+
+                        <span>Payment</span>
+
+                        <strong id="bookingPayment">
+
+                            Cash
+
+                        </strong>
+
+                    </div>
+
+                    <div class="detail-row">
+
+                        <span>Total Amount</span>
+
+                        <strong id="bookingPrice">
+
+                            ₹899
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PAYMENT OPTIONS -->
+
+        <div class="section">
+
+            <h3 class="mb-20">Payment Method</h3>
+
+            <div class="grid-2">
+
+                <div class="service-card"
+                    onclick="selectPayment('Cash')">
+
+                    <i class="fa-solid fa-money-bill-wave fa-2x"></i>
+
+                    <h4 class="mt-10">Cash</h4>
+
+                </div>
+
+                <div class="service-card"
+                    onclick="selectPayment('UPI')">
+
+                    <i class="fa-brands fa-google-pay fa-2x"></i>
+
+                    <h4 class="mt-10">UPI</h4>
+
+                </div>
+
+                <div class="service-card"
+                    onclick="selectPayment('Card')">
+
+                    <i class="fa-solid fa-credit-card fa-2x"></i>
+
+                    <h4 class="mt-10">Card</h4>
+
+                </div>
+
+                <div class="service-card"
+                    onclick="selectPayment('Wallet')">
+
+                    <i class="fa-solid fa-wallet fa-2x"></i>
+
+                    <h4 class="mt-10">Wallet</h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MECHANIC CARD -->
+
+        <div class="section">
+
+            <h3 class="mb-20">Assigned Mechanic</h3>
+
+            <div class="mechanic-card">
+
+                <div class="mechanic-info">
+
+                    <img src="assets/images/mechanic.png"
+                        alt="mechanic" />
+
+                    <div>
+
+                        <h4 id="trackingMechanic">
+
+                            Rahul Sharma
+
+                        </h4>
+
+                        <p>Certified Auto Technician</p>
+
+                        <span class="rating">
+
+                            ★ 4.9 (320 Reviews)
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <div class="icon-btn"
+                        onclick="window.location.href='tracking.html'">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NOTES -->
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3 class="mb-20">
+
+                    Service Notes
+
+                </h3>
+
+                <p>
+
+                    Your mechanic is on the way.
+                    Please keep your vehicle accessible
+                    and your phone nearby for updates.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="section">
+
+            <button class="btn btn-yellow"
+                onclick="window.location.href='tracking.html'">
+
+                Track Mechanic
+
+            </button>
+
+            <button class="btn btn-red mt-20"
+                onclick="cancelBooking()">
+
+                Cancel Booking
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JS FILES -->
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/booking.js"></script>
+
+</body>
+
+</html>
